@@ -2,12 +2,15 @@
 
 <!-- Mejoras del README por @DMsuDev -->
 
-[Readme Español](https://github.com/RiverFlow96/FullStack-TodoList/blob/main/README.md)
- • [English Readme](https://github.com/RiverFlow96/FullStack-TodoList/blob/main/README.en.md)
+**Español** · [English](README.en.md)
 
 Aplicación web fullstack para gestión de tareas con autenticación de usuarios. Permite crear, editar, completar y eliminar tareas personales.
 
 Este proyecto es parte de mi portafolio personal y está diseñado para demostrar mis habilidades en desarrollo web fullstack, incluyendo la creación de `APIs REST` con `Django` y el desarrollo de interfaces de usuario con `React`.
+
+[Abrir la aplicación](https://fullstack-todolist.pages.dev/) · [Ver la captura sin iniciar sesión](frontend/public/Screenshot.png)
+
+La aplicación abre en la pantalla de inicio de sesión. La captura de abajo muestra el espacio de trabajo de tareas sin necesidad de crear una cuenta.
 
 <p align="center">
   <img src="frontend/public/Screenshot.png" alt="Captura de la app" width="700">
